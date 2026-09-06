@@ -52,7 +52,11 @@ Here is exactly what happens during the initial login and what happens on every 
 - The API validates the token and returns data.
 - The access token is **never** exposed to the browser.
 
-```
+---
+
+### Sequence Diagram
+
+![Sequence Diagram](https://github.com/user-attachments/assets/88aeb870-c2f1-4d18-8b12-ae23f9b14a14)
 
 ### Summary of what the browser **never** sees
 - The access token  
@@ -60,5 +64,3 @@ Here is exactly what happens during the initial login and what happens on every 
 - Any direct communication with the protected APIs
 
 The only thing the browser ever carries after login is the opaque session cookie that points to the server-side session where the real tokens live. This is the core benefit of the Backend-for-Frontend (BFF) pattern used here.
-
-<img width="2028" height="1800" alt="image" src="https://github.com/user-attachments/assets/5c23e18e-5d7a-4316-9e6d-4e426ce6a307" />
